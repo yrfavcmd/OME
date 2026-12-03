@@ -8,7 +8,7 @@ Created by **Yrfavcmd** · [github.com/yrfavcmd/ome](https://github.com/yrfavcmd
 
 ## Why
 
-For generations, African textiles have carried stories — of kings and markets, weddings and festivals, and the hands that dyed, wove and stitched them. Too often they are pictured only as costume. OME presents them as what they are: sophisticated design systems that can become a tailored suit, wide-leg trousers, a gele, a clutch or a sneaker, while still carrying the story of the people who made them first. It's built for designers, fashion houses, students and anyone proud of where they come from.
+For generations, African textiles have carried stories of kings, queens and markets, weddings and festivals, and the hands that dyed, wove and stitched them. Too often they are pictured only as costume. OME presents them as what they are: sophisticated design systems that can become a tailored suit, wide-leg trousers, a gele, a clutch or a sneaker, while still carrying the story of the people who made them first. It's built for designers, fashion houses, students and anyone proud of where they come from.
 
 ## The site
 
