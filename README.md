@@ -2,7 +2,7 @@
 
 **Wear where you come from.** OME shows African textures in a new light: not as costume or something kept for special days, but as modern wear to be embraced every day. It turns the cloths of all 54 African countries into seamless textures, clothing, suits, gele, bags, shoes, beads and jewellery. You design the texture, see it on a mannequin in 3D, and download the look. Every piece keeps the name and greeting of the people who inspired it.
 
-Created by **Yrfavcmd** · [github.com/yrfavcmd/ome](https://github.com/yrfavcmd/ome) · Live at [yrfavcmd.github.io/ome](https://yrfavcmd.github.io/ome/)
+Created by **Yrfavcmd** · [github.com/yrfavcmd/ome](https://github.com/yrfavcmd/OME) · Live at [yrfavcmd.github.io/ome](https://yrfavcmd.github.io/OME/)
 
 ![OME home](assets/screenshot-home.jpg)
 
