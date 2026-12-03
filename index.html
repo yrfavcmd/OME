@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OME — African Culture and Fashion</title>
+    <meta
+      name="description"
+      content="OME — African Culture and Fashion. Turn the textile traditions of all 54 African countries into modern patterns, clothing, bags, shoes, beads and jewellery. Open source."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <meta
+      name="theme-color"
+      content="#f7f2e9"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#0f0d0a"
+      media="(prefers-color-scheme: dark)"
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="assets/icon-192.png" />
+    <!-- Link previews (X, WhatsApp, LinkedIn…) point at the GitHub Pages site -->
+    <meta property="og:url" content="https://yrfavcmd.github.io/ome/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="OME — African Culture and Fashion" />
+    <meta
+      property="og:description"
+      content="Design seamless textures from the cloths of all 54 African countries and see them as suits, gele, beads, bags and shoes in 3D. Free and open source."
+    />
+    <meta
+      property="og:image"
+      content="https://yrfavcmd.github.io/ome/assets/og-image.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="OME — African Culture and Fashion" />
+    <meta
+      name="twitter:description"
+      content="50 motifs, all 54 countries, suits, gele, beads, bags and shoes in 3D. Free and open source."
+    />
+    <meta
+      name="twitter:image"
+      content="https://yrfavcmd.github.io/ome/assets/og-image.jpg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Figtree:wght@400;500;600;700&family=Bebas+Neue&family=Playfair+Display:wght@700&family=Cinzel:wght@700&family=Righteous&family=Permanent+Marker&family=Pacifico&family=Space+Mono:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      // apply the saved theme before paint
+      try {
+        const th = localStorage.getItem("ome-theme");
+        if (th === "light" || th === "dark")
+          document.documentElement.dataset.theme = th;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <header class="top">
+      <div class="top-in">
+        <a class="brand" href="#home" aria-label="OME home">
+          <svg class="emblem" viewBox="0 0 48 48" aria-hidden="true">
+            <defs>
+              <linearGradient id="lg-gold" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f0d48a" />
+                <stop offset=".5" stop-color="#c0902f" />
+                <stop offset="1" stop-color="#7d5716" />
+              </linearGradient>
+            </defs>
+            <rect
+              x="9.5"
+              y="9.5"
+              width="29"
+              height="29"
+              rx="2.5"
+              transform="rotate(45 24 24)"
+              fill="var(--emblem-bg)"
+              stroke="url(#lg-gold)"
+              stroke-width="2"
+            />
+            <g id="emblem-teeth" fill="url(#lg-gold)"></g>
+            <circle
+              cx="24"
+              cy="24"
+              r="10.2"
+              fill="none"
+              stroke="url(#lg-gold)"
+              stroke-width="1.2"
+            />
+            <ellipse cx="24" cy="24" rx="4.4" ry="6.4" fill="url(#lg-gold)" />
+            <path
+              d="M24 18.6V29.4M22.4 20.5h-1M22.4 23h-1.2M22.4 25.5h-1.2M22.4 28h-1M25.6 20.5h1M25.6 23h1.2M25.6 25.5h1.2M25.6 28h1"
+              stroke="var(--emblem-bg)"
+              stroke-width=".9"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span class="word"
+            >OME<small class="tagline"
+              >African Culture &amp; Fashion</small
+            ></span
+          >
+        </a>
+        <nav class="tabs" aria-label="Sections">
+          <a href="#home" data-view="home">Home</a>
+          <a href="#studio" data-view="studio">Studio</a>
+          <a href="#collection" data-view="collection">Collection</a>
+          <a href="#atlas" data-view="atlas">Atlas</a>
+          <a href="#about" data-view="about">About</a>
+        </nav>
+        <button
+          class="theme"
+          id="theme-toggle"
+          aria-label="Switch light or dark theme"
+          title="Light / dark"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              class="sun"
+              d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0-5v3m0 14v3M2 12h3m14 0h3M4.9 4.9l2.1 2.1m10 10 2.1 2.1M4.9 19.1 7 17m10-10 2.1-2.1"
+            />
+            <path
+              class="moon"
+              d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"
+            />
+          </svg>
+        </button>
+      </div>
+      <div class="band decor" aria-hidden="true"></div>
+    </header>
+
+    <main>
+      <!-- ═════════════ HOME ═════════════ -->
+      <section id="view-home" class="view" aria-label="Home">
+        <div class="hero">
+          <div class="hero-copy">
+            <h1>Wear where you come from.</h1>
+            <p class="lede">
+              OME turns the cloths of all 54 African countries into modern
+              patterns, clothing, bags, shoes and beads. Designed by you, rooted
+              in them.
+            </p>
+            <div class="cta">
+              <a class="btn" href="#studio">Design a texture</a>
+              <a class="btn ghost" href="#collection">See the collection</a>
+            </div>
+            <dl class="stats">
+              <div>
+                <dt>Countries</dt>
+                <dd id="stat-countries">54</dd>
+              </div>
+              <div>
+                <dt>Cultures</dt>
+                <dd id="stat-cultures">61</dd>
+              </div>
+              <div>
+                <dt>Products</dt>
+                <dd id="stat-products">20</dd>
+              </div>
+            </dl>
+          </div>
+          <figure class="hero-art">
+            <div class="frame decor">
+              <div
+                class="hero-stage"
+                id="hero-stage"
+                role="img"
+                aria-label="A mannequin wearing an outfit made from your current texture"
+              ></div>
+            </div>
+            <figcaption id="hero-caption">
+              Inspired by Adire · Yorùbá, Nigeria
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="divider decor" aria-hidden="true"></div>
+
+        <section class="steps" aria-label="How it works">
+          <h2>From cloth to collection</h2>
+          <div class="step-grid">
+            <article class="step">
+              <div class="step-pic" id="step-pic-1"></div>
+              <h3>Begin with a story</h3>
+              <p>
+                Pick a people and their cloth in the Atlas — Tiv A’nger, Asante
+                Kente, Kuba raffia, Basotho blankets — and learn a greeting in
+                their language.
+              </p>
+              <a href="#atlas" class="link">Open the Atlas</a>
+            </article>
+            <article class="step">
+              <div class="step-pic" id="step-pic-2"></div>
+              <h3>Make the texture yours</h3>
+              <p>
+                Shape colour, motif and repeat in the Studio. Every texture is
+                seamless and exports as SVG or PNG for Figma, Canva and print.
+              </p>
+              <a href="#studio" class="link">Open the Studio</a>
+            </article>
+            <article class="step">
+              <div class="step-pic" id="step-pic-3"></div>
+              <h3>Wear it, today</h3>
+              <p>
+                See it as a buba, agbada, blazer, trousers, gele, bag, shoes or
+                beads — then dress a whole mannequin and download the look.
+              </p>
+              <a href="#collection" class="link">Open the Collection</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="roots" aria-label="Featured cultures">
+          <div class="roots-head">
+            <h2>Rooted everywhere</h2>
+            <a href="#atlas" class="link">All 54 countries</a>
+          </div>
+          <div class="roots-row" id="roots-row"></div>
+        </section>
+
+        <section class="pride decor-soft">
+          <blockquote>
+            <p>Everyone should be proud of where they come from.</p>
+          </blockquote>
+          <a class="btn" href="#collection">Dress the mannequin</a>
+        </section>
+      </section>
+
+      <!-- ═════════════ STUDIO ═════════════ -->
+      <section id="view-studio" class="view" aria-label="Texture studio">
+        <div class="page-head compact">
+          <h1>Studio</h1>
+          <p class="lede">
+            Design a seamless texture. Everything in the Collection wears what
+            you make here.
+          </p>
+        </div>
+        <div class="studio">
+          <div class="stage-col">
+            <div class="cloth-frame">
+              <div
+                id="preview"
+                class="preview"
+                role="img"
+                aria-label="Live texture preview"
+              ></div>
+              <div class="origin" id="origin" hidden></div>
+            </div>
+            <div class="toolbar">
+              <button
+                class="btn ghost"
+                id="btn-shuffle"
+                title="Same settings, new arrangement"
+              >
+                Reshuffle
+              </button>
+              <button
+                class="btn ghost"
+                id="btn-surprise"
+                title="Random cloth from the Atlas, remixed"
+              >
+                Surprise me
+              </button>
+              <label class="zoom"
+                >Zoom
+                <input
+                  type="range"
+                  id="zoom"
+                  min="80"
+                  max="640"
+                  step="10"
+                  value="260"
+                  aria-label="Texture zoom"
+              /></label>
+            </div>
+            <div class="dl-bar">
+              <div class="dl-head">
+                <h2>Download the texture</h2>
+                <a class="link" href="#collection" data-goto-download
+                  >Download collection pieces instead</a
+                >
+              </div>
+              <div class="exports four">
+                <button class="btn" id="exp-svg">Tile · SVG</button>
+                <button class="btn" id="exp-png">Tile · PNG 2048</button>
+                <button class="btn" id="exp-fabric">Fabric · PNG 3×3</button>
+                <button class="btn ghost" id="exp-copy">Copy SVG code</button>
+              </div>
+              <button class="link" id="exp-share">
+                Copy a share link to this texture
+              </button>
+              <p class="hint">
+                Tiles repeat seamlessly. In Figma use the PNG as an image fill
+                set to <b>Tile</b>; in Canva, upload it as a background.
+              </p>
+            </div>
+          </div>
+
+          <aside class="panel" aria-label="Texture controls">
+            <section class="group">
+              <h2>Start from a cloth</h2>
+              <input
+                type="search"
+                id="studio-search"
+                class="search"
+                placeholder="Search a country, people or cloth…"
+                aria-label="Search cloths by country, people or name"
+                autocomplete="off"
+              />
+              <div
+                class="results"
+                id="studio-results"
+                role="listbox"
+                aria-label="Matching cloths"
+              ></div>
+              <p class="hint">
+                All 54 countries are here — try “Zambia”, “Kente” or “Igbo”. Or
+                press <b>Surprise me</b>.
+              </p>
+            </section>
+            <section class="group" id="upload-group">
+              <h2>Upload your own cloth</h2>
+              <p class="hint" style="margin-top: 0">
+                A photo of fabric, or of someone wearing it: Igbo Akwete, an
+                Ankara wrapper, your grandmother’s aso oke. You’ll pick the part
+                of the photo to use.
+              </p>
+              <label
+                class="btn wide upload-btn"
+                for="file-in"
+                role="button"
+                tabindex="0"
+                >Upload a photo</label
+              >
+              <p class="hint">
+                You can also drag a photo onto the cloth preview.
+              </p>
+              <div class="custom-on" id="custom-on" hidden></div>
+              <div id="my-cloths-wrap" hidden>
+                <div class="sub-h">Your cloths</div>
+                <div class="my-cloths" id="my-cloths"></div>
+              </div>
+            </section>
+            <section class="group">
+              <div class="group-head">
+                <h2>Palette</h2>
+                <button class="link" id="btn-copy-palette">Copy hex</button>
+              </div>
+              <div class="swatches" id="swatches"></div>
+              <p class="hint">
+                The first color is the cloth ground; the rest are dyes and
+                threads.
+              </p>
+            </section>
+            <section class="group">
+              <div class="group-head">
+                <h2>Motifs</h2>
+                <span class="count" id="motif-count"></span>
+              </div>
+              <div class="motifs" id="motifs"></div>
+            </section>
+            <section class="group">
+              <h2>Repeat</h2>
+              <div
+                class="seg"
+                id="layouts"
+                role="radiogroup"
+                aria-label="Repeat layout"
+              ></div>
+              <label class="check"
+                ><input type="checkbox" id="alternate" /> Alternate ground
+                (checkerboard)</label
+              >
+            </section>
+            <section class="group sliders">
+              <h2>Shape &amp; finish</h2>
+              <label
+                >Cells per tile <output data-for="cells"></output
+                ><input type="range" data-key="cells" min="2" max="8" step="1"
+              /></label>
+              <label
+                >Motif size <output data-for="scale"></output
+                ><input
+                  type="range"
+                  data-key="scale"
+                  min="40"
+                  max="100"
+                  step="2"
+              /></label>
+              <label
+                >Line weight <output data-for="stroke"></output
+                ><input
+                  type="range"
+                  data-key="stroke"
+                  min="2"
+                  max="12"
+                  step="0.5"
+              /></label>
+              <label
+                >Hand-drawn wobble <output data-for="wobble"></output
+                ><input
+                  type="range"
+                  data-key="wobble"
+                  min="0"
+                  max="12"
+                  step="0.5"
+              /></label>
+              <label
+                >Dye &amp; cloth texture <output data-for="texture"></output
+                ><input
+                  type="range"
+                  data-key="texture"
+                  min="0"
+                  max="100"
+                  step="5"
+              /></label>
+            </section>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ═════════════ COLLECTION ═════════════ -->
+      <section id="view-collection" class="view" aria-label="Collection">
+        <div class="page-head compact">
+          <h1>Collection</h1>
+          <p class="lede">
+            Your texture, made into things to wear. Pick a piece, choose its
+            design, and turn it around.
+          </p>
+        </div>
+        <div class="coll-nav">
+          <div class="tex-chip">
+            <span class="tex-sw" id="tex-sw"></span
+            ><span id="tex-name">Your texture</span
+            ><a class="link" href="#studio">Change texture</a
+            ><label
+              class="link upload-btn"
+              for="file-in"
+              role="button"
+              tabindex="0"
+              >Upload a cloth photo</label
+            ><label
+              class="link upload-btn"
+              for="piece-in"
+              role="button"
+              tabindex="0"
+              >Upload your own piece</label
+            >
+          </div>
+          <div
+            class="cats"
+            id="cats"
+            role="tablist"
+            aria-label="Category"
+          ></div>
+          <div
+            class="items"
+            id="items"
+            role="radiogroup"
+            aria-label="Product"
+          ></div>
+        </div>
+        <div class="collection">
+          <div class="stage-col">
+            <div class="mock-frame">
+              <div
+                id="stage"
+                class="stage"
+                tabindex="0"
+                role="img"
+                aria-label="Product mockup — drag or use arrow keys to turn it"
+              >
+                <canvas id="gl" class="gl" hidden></canvas>
+              </div>
+              <div
+                class="seg mode"
+                id="mode"
+                role="radiogroup"
+                aria-label="View"
+              >
+                <button role="radio" data-id="3d">3D</button>
+                <button role="radio" data-id="2d">Illustration</button>
+              </div>
+              <div class="card3d" id="card3d" hidden></div>
+              <div class="mock-hint" id="mock-hint">Drag to turn ↔</div>
+            </div>
+            <div class="vhead">
+              <span class="vcount" id="vcount"></span>
+              <button
+                class="btn ghost"
+                id="coll-surprise"
+                title="Pick a random design (or a random full outfit)"
+              >
+                Surprise me
+              </button>
+            </div>
+            <div
+              class="variants"
+              id="variants"
+              role="radiogroup"
+              aria-label="Design type"
+            ></div>
+            <div class="turn" id="turn">
+              <button class="btn ghost" id="turn-front">Front</button>
+              <label class="turn-slide"
+                ><span>Turn</span
+                ><input
+                  type="range"
+                  id="turn-angle"
+                  min="-180"
+                  max="180"
+                  step="1"
+                  value="0"
+                  aria-label="Turn the product"
+              /></label>
+              <button class="btn ghost" id="turn-back">Back</button>
+              <button class="btn ghost" id="turn-spin" aria-pressed="false">
+                Spin
+              </button>
+            </div>
+            <div class="dl-quick">
+              <button class="btn" id="exp-mock">
+                Download this piece · PNG
+              </button>
+              <button class="btn ghost" id="open-picks">
+                Choose pieces to download
+              </button>
+            </div>
+          </div>
+
+          <aside class="panel" aria-label="Collection controls">
+            <div class="ptabs" role="tablist">
+              <button role="tab" data-tab="style" aria-selected="true">
+                Style
+              </button>
+              <button role="tab" data-tab="name" aria-selected="false">
+                Name
+              </button>
+              <button role="tab" data-tab="download" aria-selected="false">
+                Download
+              </button>
+            </div>
+
+            <div class="ptab" id="tab-style">
+              <section class="group" id="outfit-group">
+                <h2>Build the outfit</h2>
+                <p class="hint" style="margin-top: -6px">
+                  Customize every piece on its own — what it is, its design, and
+                  whether it wears the texture or a plain colour. A white top
+                  with textured trousers, a textured gele with black shoes…
+                  anything.
+                </p>
+                <div class="slots" id="outfit-opts"></div>
+              </section>
+              <section class="group" id="piece-group">
+                <h2>Customize this piece</h2>
+                <div id="piece-editor"></div>
+                <p class="hint">
+                  These settings follow the piece everywhere — on its own and
+                  inside the outfit.
+                </p>
+              </section>
+              <section class="group">
+                <h2>Mannequin</h2>
+                <div
+                  class="seg"
+                  id="form-pick"
+                  role="radiogroup"
+                  aria-label="Mannequin"
+                >
+                  <button role="radio" data-id="white">White</button>
+                  <button role="radio" data-id="black">Black</button>
+                  <button role="radio" data-id="none">None</button>
+                </div>
+                <p class="hint">
+                  “None” shows the piece on its own and an invisible mannequin.
+                </p>
+              </section>
+            </div>
+
+            <div class="ptab" id="tab-name" hidden>
+              <section class="group">
+                <div class="group-head">
+                  <h2>Name on the piece</h2>
+                  <button class="link" id="btn-label-reset">Reset text</button>
+                </div>
+                <label class="check"
+                  ><input type="checkbox" id="label-show" /> Show the people’s
+                  name</label
+                >
+                <div class="label-opts" id="label-opts">
+                  <label class="field"
+                    >Name or text<input
+                      type="text"
+                      id="label-title"
+                      maxlength="32"
+                      placeholder="e.g. Tiv · A’nger"
+                  /></label>
+                  <label class="check"
+                    ><input type="checkbox" id="label-greet" /> Add the
+                    greeting</label
+                  >
+                  <div
+                    class="seg"
+                    id="label-style"
+                    role="radiogroup"
+                    aria-label="Label style"
+                  >
+                    <button role="radio" data-id="print">Print</button>
+                    <button role="radio" data-id="patch">Sewn patch</button>
+                    <button role="radio" data-id="tag">Hang tag</button>
+                  </div>
+                  <div class="sub-h">Font</div>
+                  <div
+                    class="fonts"
+                    id="fonts"
+                    role="radiogroup"
+                    aria-label="Font"
+                  ></div>
+                  <div class="print-opts" id="print-opts">
+                    <div class="sub-h">Print color</div>
+                    <div
+                      class="inks"
+                      id="print-colors"
+                      role="radiogroup"
+                      aria-label="Print color"
+                    ></div>
+                    <label class="slide"
+                      >Text size <output id="print-size-out"></output
+                      ><input
+                        type="range"
+                        id="print-size"
+                        min="50"
+                        max="160"
+                        step="5"
+                    /></label>
+                    <label class="check"
+                      ><input type="checkbox" id="print-outline" /> Outline so
+                      it reads on busy patterns</label
+                    >
+                  </div>
+                </div>
+                <p class="hint">
+                  <b>Print</b> puts the name straight on the fabric. Beads,
+                  jewellery, bags, shoes, bottoms, headwear and outfits show it
+                  on a display card.
+                </p>
+              </section>
+            </div>
+
+            <div class="ptab" id="tab-download" hidden>
+              <section class="group">
+                <h2>Download collection pieces</h2>
+                <p class="hint">
+                  Tick only what you want — just the beads, just the bags, or
+                  everything.
+                </p>
+                <div
+                  class="picks"
+                  id="picks"
+                  role="group"
+                  aria-label="Products to download"
+                ></div>
+                <div class="pick-tools">
+                  <button class="link" id="pick-all">Select all</button
+                  ><button class="link" id="pick-none">Clear</button>
+                </div>
+                <label class="check"
+                  ><input type="checkbox" id="pick-texture" /> Add the texture
+                  files to the ZIP</label
+                >
+                <button class="btn wide" id="exp-picked">
+                  Download selected
+                </button>
+                <div class="progress" id="dl-progress" hidden>
+                  <div id="dl-bar"></div>
+                </div>
+                <p class="hint">
+                  One piece saves as a PNG (1600 × 1920); several come together
+                  in a ZIP.
+                </p>
+              </section>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ═════════════ ATLAS ═════════════ -->
+      <section id="view-atlas" class="view" aria-label="Atlas of cloth">
+        <div class="page-head atlas-head">
+          <div>
+            <h1>An atlas of cloth</h1>
+            <p class="lede">
+              Every one of Africa’s 54 countries — its peoples, a greeting in
+              their language, their traditions and their cloth. Open any cloth
+              in the Studio to begin.
+            </p>
+          </div>
+          <div class="atlas-tools">
+            <input
+              type="search"
+              id="search"
+              placeholder="Search people, country, cloth…"
+              aria-label="Search the atlas"
+            />
+            <div
+              class="chips"
+              id="regions"
+              role="tablist"
+              aria-label="Region"
+            ></div>
+            <p class="count" id="atlas-count"></p>
+          </div>
+        </div>
+        <div class="grid" id="atlas-grid"></div>
+        <p class="empty" id="atlas-empty" hidden>
+          Nothing matches that yet — maybe it’s a culture you can add? See the
+          About page.
+        </p>
+      </section>
+
+      <!-- ═════════════ ABOUT ═════════════ -->
+      <section id="view-about" class="view" aria-label="About">
+        <div class="about">
+          <div class="page-head">
+            <h1>About OME</h1>
+            <p class="lede">
+              African culture and fashion, seen in a new light. OME takes the
+              textures of Africa’s peoples and shows them as what they can be
+              today: modern wear to be worn with pride, every day.
+            </p>
+          </div>
+          <div class="about-cols">
+            <div>
+              <h2>What OME is about</h2>
+              <p>
+                For generations, African textiles have carried stories — of
+                kings, queens and markets, weddings and festivals, of the hands
+                that dyed, wove and stitched them. Too often they are pictured
+                only as costume, or only for special days. OME exists to change
+                that view.
+              </p>
+              <p>
+                Here, an Isiagu lion head becomes a tailored suit, an Adire
+                pattern becomes a pair of sneakers, a Venda stripe becomes a
+                gele, and Fulani gold becomes the finishing touch of an everyday
+                outfit. The aim is simple: to show African textures as modern
+                fashion, and to invite everyone — designers, fashion houses,
+                students and anyone proud of where they come from — to embrace
+                them.
+              </p>
+              <h2>What you can do</h2>
+              <p>
+                Design a seamless texture in the <b>Studio</b> from 70 original
+                motifs. See it on 22 products and 178 designs in the
+                <b>Collection</b> — suits, gele, beads, bags, shoes and more —
+                in 3D, on a white, black or invisible mannequin, and upload
+                photos of your own beads, shoes or wrappers to style them too.
+                The <b>Atlas</b> covers 82 peoples across all 54 African
+                countries, each with a greeting in their own language.
+              </p>
+            </div>
+            <div>
+              <h2>Who made it</h2>
+              <p>
+                OME was created by <b>Yrfavcmd</b>. It is free and open source,
+                and the full project lives on GitHub at
+                <a
+                  href="https://github.com/yrfavcmd/ome"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/yrfavcmd/ome</a
+                >.
+              </p>
+              <h2>A note on respect</h2>
+              <p>
+                The motifs are original abstractions <i>inspired by</i> these
+                traditions — not photographs or copies of real cloth. They do
+                not reproduce sacred, society-owned or named heritage designs
+                such as Nsibidi signs, Adinkra symbols or named Kente patterns.
+                Use OME to learn and to make new work, and credit the traditions
+                that inspire you.
+              </p>
+              <h2>Help it grow</h2>
+              <p>
+                Africa has thousands of peoples and cloths, and OME will never
+                be finished. Speak one of these languages, or know a cloth
+                that’s missing? Corrections to spellings, tone marks and
+                cultural notes are especially welcome — open an issue or a pull
+                request on
+                <a
+                  href="https://github.com/yrfavcmd/ome"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="band decor" aria-hidden="true"></div>
+      <div class="foot-in">
+        <span class="word small"
+          >OME<small class="tagline">African Culture &amp; Fashion</small></span
+        >
+        <p>
+          Created by
+          <a
+            href="https://github.com/yrfavcmd/ome"
+            target="_blank"
+            rel="noopener"
+            ><b>Yrfavcmd</b></a
+          >
+          ·
+          <a
+            href="https://github.com/yrfavcmd/ome"
+            target="_blank"
+            rel="noopener"
+            >Open source on GitHub</a
+          >
+          · MIT licence · No accounts, no tracking — everything runs in your
+          browser.
+        </p>
+      </div>
+    </footer>
+
+    <input
+      type="file"
+      id="file-in"
+      class="file-in"
+      accept="image/*"
+      aria-label="Choose a cloth photo"
+    />
+
+    <dialog class="modal" id="crop-modal" aria-labelledby="crop-title">
+      <form method="dialog" class="modal-in">
+        <h2 id="crop-title">Pick the cloth</h2>
+        <p class="hint">
+          Drag the square over the fabric. For a photo of someone wearing it,
+          choose a flat part of the garment.
+        </p>
+        <div class="crop-wrap">
+          <div class="crop-stage" id="crop-stage">
+            <canvas id="crop-canvas"></canvas>
+            <div class="crop-box" id="crop-box"></div>
+          </div>
+          <div class="crop-side">
+            <div
+              class="crop-preview"
+              id="crop-preview"
+              role="img"
+              aria-label="How the cloth repeats"
+            ></div>
+            <label class="slide"
+              >Area size <output id="crop-size-out"></output
+              ><input
+                type="range"
+                id="crop-size"
+                min="10"
+                max="100"
+                step="1"
+                value="45"
+            /></label>
+            <div class="sub-h">How it repeats</div>
+            <div
+              class="seg"
+              id="crop-mode"
+              role="radiogroup"
+              aria-label="Repeat"
+            >
+              <button
+                type="button"
+                role="radio"
+                data-id="blend"
+                aria-checked="true"
+              >
+                Blend seams
+              </button>
+              <button
+                type="button"
+                role="radio"
+                data-id="mirror"
+                aria-checked="false"
+              >
+                Mirror
+              </button>
+              <button
+                type="button"
+                role="radio"
+                data-id="straight"
+                aria-checked="false"
+              >
+                Straight
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button
+            class="btn ghost"
+            value="cancel"
+            type="button"
+            id="crop-cancel"
+          >
+            Cancel
+          </button>
+          <button class="btn" type="button" id="crop-use">
+            Use this cloth
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog class="modal small" id="save-modal" aria-labelledby="save-title">
+      <form method="dialog" class="modal-in">
+        <div class="save-head">
+          <span class="save-sw" id="save-sw"></span>
+          <div>
+            <h2 id="save-title">Save it to your textiles?</h2>
+            <p class="hint">
+              It’s already on the Studio and Collection. Saving keeps it in
+              “Your cloths” on this device.
+            </p>
+          </div>
+        </div>
+        <label class="field"
+          >Name of the cloth<input
+            type="text"
+            id="save-name"
+            maxlength="40"
+            placeholder="e.g. Akwete"
+        /></label>
+        <div class="two">
+          <label class="field"
+            >People<input
+              type="text"
+              id="save-people"
+              maxlength="30"
+              placeholder="e.g. Igbo"
+          /></label>
+          <label class="field"
+            >Country<input
+              type="text"
+              id="save-country"
+              maxlength="30"
+              placeholder="e.g. Nigeria"
+          /></label>
+        </div>
+        <div class="modal-actions">
+          <button class="btn ghost" type="button" id="save-no">
+            No, just try it
+          </button>
+          <button class="btn" type="button" id="save-yes">Yes, save it</button>
+        </div>
+      </form>
+    </dialog>
+
+    <input
+      type="file"
+      id="piece-in"
+      class="file-in"
+      accept="image/*"
+      aria-label="Upload a photo of your own beads, shoes, wrapper, bag or clothing"
+    />
+    <dialog class="modal" id="piece-modal" aria-labelledby="piece-title">
+      <form method="dialog" class="modal-in">
+        <div>
+          <h2 id="piece-title">Add your own piece</h2>
+          <p class="hint">
+            A photo of your beads, shoes, wrapper, bag, gele or clothes. It
+            joins that collection (marked ★) and can be worn in any outfit. A
+            plain background works best — we cut it out for you.
+          </p>
+        </div>
+        <div class="piece-grid">
+          <div class="piece-preview checker">
+            <canvas id="piece-canvas" width="400" height="400"></canvas>
+          </div>
+          <div class="piece-fields">
+            <label class="field"
+              >What is it?<select id="piece-kind"></select
+            ></label>
+            <label class="field"
+              >Name<input
+                type="text"
+                id="piece-name"
+                maxlength="36"
+                placeholder="e.g. Grandma’s coral beads"
+            /></label>
+            <label class="field"
+              >Remove the background
+              <span class="row"
+                ><input
+                  type="range"
+                  id="piece-tol"
+                  min="0"
+                  max="90"
+                  value="38"
+                  aria-label="How much background to remove"
+                /><output id="piece-tol-out">38</output></span
+              >
+              <span class="hint"
+                >Slide right to remove more of the background, or to 0 to keep
+                the photo as it is.</span
+              >
+            </label>
+          </div>
+        </div>
+        <div class="mine-list" id="mine-list"></div>
+        <div class="modal-actions">
+          <label
+            class="btn ghost upload-btn"
+            for="piece-in"
+            role="button"
+            tabindex="0"
+            >Choose a photo</label
+          >
+          <button class="btn ghost" type="button" id="piece-cancel">
+            Close
+          </button>
+          <button class="btn" type="button" id="piece-save">
+            Add to the collection
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/motifs.js"></script>
+    <script src="js/pattern.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/data-more.js"></script>
+    <script src="js/mockups.js"></script>
+    <script src="js/gl3d.js"></script>
+    <script src="js/products3d.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
